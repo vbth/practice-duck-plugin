@@ -204,7 +204,7 @@ Layouts are made on request, nothing by default. At Stop B, four things are chos
 
 The marking colour is asked at Stop B, right after the layouts: red (default), blue or orange. Red can be hard to tell from black with red-green colour blindness; blue and orange stay clearly apart.
 
-<p><img src="img/marking-colours.svg" alt="Marking colours: red #D9251D (default), blue #0072B2, orange #D55E00" width="330"><br>Red <code>#D9251D</code> (default) · Blue <code>#0072B2</code> · Orange <code>#D55E00</code></p>
+<table><tr><td align="center"><img src="img/marking-red-en-1020.webp" alt="Layout 4, part Alto, marking colour red <code>#d9251d</code> (default)" width="270"><br>Red <code>#D9251D</code> (default)</td><td align="center"><img src="img/marking-blue-en-1020.webp" alt="Layout 4, part Alto, marking colour blue <code>#0072b2</code>" width="270"><br>Blue <code>#0072B2</code></td><td align="center"><img src="img/marking-orange-en-1020.webp" alt="Layout 4, part Alto, marking colour orange <code>#d55e00</code>" width="270"><br>Orange <code>#D55E00</code></td></tr></table>
 
 </details>
 

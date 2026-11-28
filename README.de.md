@@ -204,7 +204,7 @@ Layouts entstehen auf Wunsch, nichts davon automatisch. Bei Stopp B stehen vier 
 
 Die Markierungsfarbe wird bei Stopp B direkt nach den Layouts abgefragt: Rot (Standard), Blau oder Orange. Rot kann bei Rot-Grün-Sehschwäche schwer von Schwarz zu unterscheiden sein; Blau und Orange bleiben gut unterscheidbar.
 
-<p><img src="img/marking-colours.svg" alt="Markierungsfarben: Rot #D9251D (Standard), Blau #0072B2, Orange #D55E00" width="330"><br>Rot <code>#D9251D</code> (Standard) · Blau <code>#0072B2</code> · Orange <code>#D55E00</code></p>
+<table><tr><td align="center"><img src="img/marking-red-de-1020.webp" alt="Layout 4, Stimme Alt, Markierungsfarbe rot <code>#d9251d</code> (standard)" width="270"><br>Rot <code>#D9251D</code> (Standard)</td><td align="center"><img src="img/marking-blue-de-1020.webp" alt="Layout 4, Stimme Alt, Markierungsfarbe blau <code>#0072b2</code>" width="270"><br>Blau <code>#0072B2</code></td><td align="center"><img src="img/marking-orange-de-1020.webp" alt="Layout 4, Stimme Alt, Markierungsfarbe orange <code>#d55e00</code>" width="270"><br>Orange <code>#D55E00</code></td></tr></table>
 
 </details>
 
